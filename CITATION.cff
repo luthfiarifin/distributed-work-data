@@ -3,6 +3,7 @@ message: "If you use these data or scripts, please cite the paper and this relea
 type: dataset
 title: "Data and code for \"From Human Requests to Distributed Work in an LLM Multi-Agent Workspace\""
 version: v1.0
+doi: 10.5281/zenodo.24741398
 license:
   - CC-BY-4.0
   - MIT
