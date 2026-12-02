@@ -1,6 +1,8 @@
 # Data and code for "From Human Requests to Distributed Work in an LLM Multi-Agent Workspace"
 
-This repository holds the pseudonymous, text-free structural log and the scripts that reproduce the numbers, the data figure and the data tables reported in the paper.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24741398.svg)](https://doi.org/10.5281/zenodo.24741398)
+
+This repository holds the pseudonymous, text-free structural log and the scripts that reproduce the numbers, the data figure and the data tables reported in the paper "From Human Requests to Distributed Work in an LLM Multi-Agent Workspace" (M. L. Arifin and S. G. Rabiha, DeSE 2026, IEEE). Release v1.0 is archived on Zenodo: [doi:10.5281/zenodo.24741398](https://doi.org/10.5281/zenodo.24741398).
 
 **Setting.** The data come from a self-hosted multi-agent workspace whose source code is publicly available, used by a small Indonesian digital-services firm. They cover the workspace's first 20 days of operation (the study window).
 
@@ -39,6 +41,7 @@ The request objects and the relations that the paper's RQ1 reads from the object
 | `expected_figures.json` | the plotted rows of Fig. 2 (all three panels), checked by `scripts/export_floats.py` |
 | `scripts/reproduce.py` | recomputes every key from `data/` and compares it with `expected_numbers.json` |
 | `scripts/export_floats.py` | redraws Fig. 2 and rebuilds the data tables from `data/` (through `reproduce.py`) and checks every plotted value and table cell |
+| `CITATION.cff`, `.zenodo.json` | citation and archive metadata (GitHub's "Cite this repository" and the Zenodo record) |
 
 ## Reproduce
 
@@ -71,4 +74,21 @@ It writes to `output/` (not tracked): `fig_spread_concentration.pdf|png` (Fig. 2
 - Code (`scripts/`): MIT License, see `LICENSE`.
 - Data (`data/`, `expected_numbers.json`, `expected_figures.json`): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-DATA`.
 
-Please cite the paper when you use the data.
+## How to cite
+
+Please cite the paper, and the data release when you use the data or scripts.
+
+- Paper: M. L. Arifin and S. G. Rabiha, "From Human Requests to Distributed Work in an LLM Multi-Agent Workspace," in *Proc. 19th Int. Conf. on Developments in eSystems Engineering (DeSE 2026)*, IEEE, 2026.
+- Data and code: M. L. Arifin and S. G. Rabiha, *Data and code for "From Human Requests to Distributed Work in an LLM Multi-Agent Workspace"*, v1.0, Zenodo, 2026, doi:[10.5281/zenodo.24741398](https://doi.org/10.5281/zenodo.24741398).
+
+```bibtex
+@misc{arifin2026distworkdata,
+  author    = {Arifin, Muhammad Luthfi and Rabiha, Sucianna Ghadati},
+  title     = {Data and code for ``From Human Requests to Distributed Work in an {LLM} Multi-Agent Workspace''},
+  version   = {v1.0},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.24741398},
+  url       = {https://doi.org/10.5281/zenodo.24741398}
+}
+```
