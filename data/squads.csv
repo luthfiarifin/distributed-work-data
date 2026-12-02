@@ -1,0 +1,20 @@
+squad_code,display_label,function_family,leader_agent,archived
+S22,Engineering A,Engineering,A214,False
+S26,Archived squad,Small squads (pooled),A287,True
+S27,Small squad C,Small squads (pooled),A287,False
+S29,Content A,Content,A306,False
+S30,Engineering C,Engineering,A309,False
+S31,Design C,Design,A334,False
+S35,Operations,Operations,A357,False
+S37,Design A,Design,A374,False
+S38,Small squad A,Small squads (pooled),A406,False
+S42,Strategy A,Strategy,A436,False
+S53,Design B,Design,A501,False
+S65,Content C,Content,A582,False
+S71,Content B,Content,A674,False
+S73,Small squad B,Small squads (pooled),A715,False
+S80,Small squad D,Small squads (pooled),A736,False
+S90,Engineering B,Engineering,A791,False
+S93,Strategy B,Strategy,A812,False
+S96,Strategy C,Strategy,A951,False
+S99,Small squad E,Small squads (pooled),A987,False
