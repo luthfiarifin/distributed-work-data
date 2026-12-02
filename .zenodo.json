@@ -1,0 +1,20 @@
+{
+  "title": "Data and code for \"From Human Requests to Distributed Work in an LLM Multi-Agent Workspace\"",
+  "upload_type": "dataset",
+  "version": "v1.0",
+  "description": "<p>Pseudonymous, text-free structural log of the first 20 days of an LLM multi-agent workspace used by a small digital-services firm (request chains, runs, tasks, assignment and trigger acts, squads, handovers, and an OCEL 2.0 subset), with the scripts that reproduce every number, the data figure and the data tables of the DeSE 2026 paper \"From Human Requests to Distributed Work in an LLM Multi-Agent Workspace\". Human members are pooled into one actor; times are hours from the window start; there is no free text. Code: MIT License. Data: CC BY 4.0. See README.md for what the data are and are not.</p>",
+  "creators": [
+    {"name": "Arifin, Muhammad Luthfi", "affiliation": "Bina Nusantara University"},
+    {"name": "Rabiha, Sucianna Ghadati", "affiliation": "Bina Nusantara University"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "agentic AI",
+    "work allocation",
+    "object-centric process mining",
+    "OCEL 2.0",
+    "LLM multi-agent systems",
+    "organizational mining"
+  ],
+  "notes": "Supplement to the DeSE 2026 paper (19th International Conference on Developments in eSystems Engineering). Code in scripts/ is MIT-licensed; data files are CC BY 4.0."
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the paper and this release."
+type: dataset
+title: "Data and code for \"From Human Requests to Distributed Work in an LLM Multi-Agent Workspace\""
+version: v1.0
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/luthfiarifin/distributed-work-data"
+authors:
+  - family-names: Arifin
+    given-names: Muhammad Luthfi
+    affiliation: Bina Nusantara University
+  - family-names: Rabiha
+    given-names: Sucianna Ghadati
+    affiliation: Bina Nusantara University
+keywords:
+  - agentic AI
+  - work allocation
+  - object-centric process mining
+  - LLM multi-agent systems
+preferred-citation:
+  type: conference-paper
+  title: "From Human Requests to Distributed Work in an LLM Multi-Agent Workspace"
+  authors:
+    - family-names: Arifin
+      given-names: Muhammad Luthfi
+    - family-names: Rabiha
+      given-names: Sucianna Ghadati
+  collection-title: "19th International Conference on Developments in eSystems Engineering (DeSE 2026)"
+  publisher:
+    name: IEEE
+  year: 2026
